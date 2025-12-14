@@ -1,0 +1,5 @@
+{
+  "name": "VolOpt Analytics",
+  "description": "A professional-grade option pricing and volatility analysis dashboard featuring SVI/Heston calibration visualization, Greeks analysis, and AI-powered strategy insights.",
+  "requestFramePermissions": []
+}
